@@ -27,8 +27,8 @@
   --bg:#07090D;--bg2:#0B0F15;--surface:#10151C;--surface2:#161C25;
   --ink:#EDF0F4;--muted:#98A2B0;--faint:#667180;
   --line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.15);
-  --brass:#C6A054;--brass2:#E6C87F;--steel:#7FA6B8;
-  --p1:198,160,84;--p2:127,166,184;
+  --brass:#C6A054;--brass2:#E6C87F;--steel:#7FA6B8;--ember:#D9622B;
+  --p1:198,160,84;--p2:127,166,184;--p3:217,98,43;
   --hdr:rgba(7,9,13,.72);--btn-ink:#0A0C10;
   --shadow:0 40px 90px -40px rgba(0,0,0,.8);
   --f-head:"Manrope","Inter",system-ui,sans-serif;
@@ -41,8 +41,8 @@
   --bg:#F5F6F8;--bg2:#ECEFF2;--surface:#FFFFFF;--surface2:#F1F3F6;
   --ink:#0B1016;--muted:#4E5966;--faint:#7A8592;
   --line:rgba(10,20,30,.1);--line2:rgba(10,20,30,.18);
-  --brass:#8A6410;--brass2:#A67A1C;--steel:#2D5568;
-  --p1:138,100,16;--p2:45,85,104;
+  --brass:#8A6410;--brass2:#A67A1C;--steel:#2D5568;--ember:#B8431A;
+  --p1:138,100,16;--p2:45,85,104;--p3:184,67,26;
   --hdr:rgba(245,246,248,.78);--btn-ink:#FFFFFF;
   --shadow:0 40px 90px -45px rgba(20,30,45,.35);
   color-scheme:light;
@@ -340,6 +340,13 @@ p{margin:0 0 1em}
   .card:hover,.dcard:hover,.ptile:hover{transform:none}
 }
 
+
+.btn-primary{background:linear-gradient(135deg,var(--brass2),var(--ember))}
+.btn-primary:hover{box-shadow:0 14px 38px -10px rgba(var(--p3),.8)}
+::selection{background:rgba(var(--p3),.45);color:var(--ink)}
+:focus-visible{outline-color:var(--ember)}
+.eyebrow .ico{color:var(--ember)}
+a:hover{color:var(--brass2)}
 </style>
 </head>
 <body>
@@ -347,7 +354,7 @@ p{margin:0 0 1em}
 
 <header class="hdr" id="hdr">
   <div class="hwrap">
-    <a class="brand" href="#top" aria-label="Forgehold Technologies home"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="3" width="26" height="26" rx="2" fill="none" stroke="var(--brass)" stroke-width="1.6"/><path d="M9 23 16 9l7 14z" fill="none" stroke="var(--steel)" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 25h16" stroke="var(--brass)" stroke-width="1.6" stroke-linecap="round"/></svg><span class="bt"><b>FORGEHOLD</b><small>TECHNOLOGIES</small></span></a>
+    <a class="brand" href="#top" aria-label="Forgehold Technologies home"><img class="logo" src="/forgehold-mark.svg" alt="" width="34" height="34"><span class="bt"><b>FORGEHOLD</b><small>TECHNOLOGIES</small></span></a>
     <nav class="dnav" aria-label="Primary">
       <div class="has-mega" id="pm">
         <button type="button" class="navbtn" id="pbtn" aria-expanded="false" aria-controls="mega">Platforms<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
@@ -490,7 +497,7 @@ p{margin:0 0 1em}
   <div class="wrap">
     <div class="fgrid">
       <div class="fbrand">
-        <a class="brand" href="#top"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="3" width="26" height="26" rx="2" fill="none" stroke="var(--brass)" stroke-width="1.6"/><path d="M9 23 16 9l7 14z" fill="none" stroke="var(--steel)" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 25h16" stroke="var(--brass)" stroke-width="1.6" stroke-linecap="round"/></svg><span class="bt"><b>FORGEHOLD</b><small>TECHNOLOGIES</small></span></a>
+        <a class="brand" href="#top"><img class="logo" src="/forgehold-mark.svg" alt="" width="34" height="34"><span class="bt"><b>FORGEHOLD</b><small>TECHNOLOGIES</small></span></a>
         <p>An independent software company. Engines, tools and systems.</p>
       </div>
       <div><h4>Platforms</h4><a href="#p-estate">ForgeEstate</a></div>
@@ -504,7 +511,7 @@ p{margin:0 0 1em}
 <div class="overlay" id="overlay" hidden>
   <div class="obar"><div class="hwrap obar-in">
     <a class="back" href="#platforms"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All platforms</a>
-    <a class="brand" href="#top"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="3" width="26" height="26" rx="2" fill="none" stroke="var(--brass)" stroke-width="1.6"/><path d="M9 23 16 9l7 14z" fill="none" stroke="var(--steel)" stroke-width="1.6" stroke-linejoin="round"/><path d="M8 25h16" stroke="var(--brass)" stroke-width="1.6" stroke-linecap="round"/></svg><span class="bt"><b>FORGEHOLD</b><small>TECHNOLOGIES</small></span></a>
+    <a class="brand" href="#top"><img class="logo" src="/forgehold-mark.svg" alt="" width="34" height="34"><span class="bt"><b>FORGEHOLD</b><small>TECHNOLOGIES</small></span></a>
     <a class="btn btn-primary btn-sm" href="#contact">Contact us</a>
   </div></div>
   <div class="oscroll" id="oscroll">
